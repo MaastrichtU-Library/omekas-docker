@@ -210,8 +210,10 @@ RUN curl -L https://github.com/biblibre/omeka-s-module-CreateMissingThumbnails/r
     rm /tmp/CreateMissingThumbnails.zip
 
 ARG ENV_MODULE_CSVImport_VERSION
-# Use Daniel-KM's forked version 2.6.3, until https://github.com/omeka-s-modules/CSVImport/pull/235 is merged and released.
-# This contains an updated OpenSpout version that is compatible with BulkExport 3.4.40 and higher
+# Use Daniel-KM's forked version 2.6.3, which contains an updated OpenSpout version that is compatible with BulkExport 3.4.40 and higher
+# Daniel proposed a pull request (see https://github.com/omeka-s-modules/CSVImport/pull/235), but the Omeka team prefers their own
+# implementation that contains the necessary fixes (version 2.7). However, that 2.7 version is only compatible with Omeka S 4.2.0 and higher.
+# Conclusion: we use Daniel's forked version 2.6.3 for now, until Omeka S 4.2.0 is released and we can switch to the official Omeka S module CSVImport version 2.7.
 #RUN curl -L https://github.com/omeka-s-modules/CSVImport/releases/download/v${ENV_MODULE_CSVImport_VERSION}/CSVImport-${ENV_MODULE_CSVImport_VERSION}.zip --output /tmp/CSVImport.zip && \
 #    unzip -q /tmp/CSVImport.zip -d modules/ && \
 #    rm /tmp/CSVImport.zip
