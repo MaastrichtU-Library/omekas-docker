@@ -4143,7 +4143,6 @@ INSERT INTO `resource_template` (`id`, `owner_id`, `resource_class_id`, `title_p
 (2, 1, 1000, 1, 4, 'CC-License'),
 (3, 1, 684, 1451, 738, '3-D models'),
 (4, 1, 545, 1451, 738, 'Audio'),
-(5, 1, 790, 1451, 738, 'Book'),
 (6, 1, 692, 1451, 738, 'General Collection'),
 (7, 1, 692, 1451, 738, 'Journal Collection'),
 (8, 1, 559, 1451, 738, 'Journal Issue'),
@@ -4156,7 +4155,8 @@ INSERT INTO `resource_template` (`id`, `owner_id`, `resource_class_id`, `title_p
 (15, 1, 788, 1451, 738, 'LDS Dataset'),
 (16, 1, 711, 1451, 738, 'LDS Distribution'),
 (17, 1, 460, 1451, 1524, 'LDS Organization'),
-(18, 1, 473, 1451, 1001, 'LDS Person');
+(18, 1, 473, 1451, 1001, 'LDS Person'),
+(19, 1, 790, 1451, 738, 'Book');
 
 -- --------------------------------------------------------
 
@@ -4237,36 +4237,6 @@ INSERT INTO `resource_template_property` (`id`, `resource_template_id`, `propert
 (53, 4, 1441, 'Access condition', NULL, 15, '[\"literal\",\"numeric:timestamp\"]', 0, 0, NULL),
 (54, 4, 1512, 'Copyright', NULL, 16, '[\"literal\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
 (55, 4, 1499, 'Provider', NULL, 17, '[\"literal\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(56, 5, 1451, 'Book title', NULL, 1, '[\"literal\"]', 1, 0, NULL),
-(57, 5, 903, 'Author', NULL, 2, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(58, 5, 1396, 'Translator', NULL, 3, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(59, 5, 1430, 'Editor', NULL, 4, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(60, 5, 1408, 'Illustrator', NULL, 5, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(61, 5, 562, 'Contributor', NULL, 6, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(62, 5, 738, 'Description', NULL, 7, NULL, 0, 0, NULL),
-(63, 5, 1216, 'Place of publication', NULL, 8, '[\"literal\",\"valuesuggest:geonames:geonames\"]', 0, 0, NULL),
-(64, 5, 1527, 'Publisher', NULL, 9, '[\"literal\",\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(65, 5, 556, 'Year of publication', NULL, 10, '[\"literal\",\"numeric:timestamp\",\"numeric:interval\"]', 0, 0, NULL),
-(66, 5, 519, 'Copyright year', NULL, 11, '[\"literal\",\"numeric:timestamp\"]', 0, 0, NULL),
-(67, 5, 791, 'Manufacturer', NULL, 12, '[\"literal\",\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(68, 5, 116, 'Physical Description', NULL, 13, NULL, 0, 0, NULL),
-(69, 5, 767, 'Language', NULL, 14, '[\"valuesuggest:lc:iso6391\",\"customvocab:1\"]', 0, 0, NULL),
-(70, 5, 934, 'Edition', NULL, 15, '[\"literal\"]', 0, 0, NULL),
-(71, 5, 858, 'Serial Title', NULL, 16, '[\"literal\"]', 0, 0, NULL),
-(72, 5, 358, 'Volume', NULL, 17, '[\"literal\"]', 0, 0, NULL),
-(73, 5, 276, 'ISBN', NULL, 18, '[\"literal\"]', 0, 0, NULL),
-(74, 5, 1394, 'Call number', NULL, 19, '[\"literal\",\"valuesuggest:geonames:geonames\"]', 0, 0, NULL),
-(75, 5, 574, 'Abstract', NULL, 20, '[\"literal\"]', 0, 0, NULL),
-(76, 5, 772, 'Keywords', NULL, 21, '[\"literal\"]', 0, 0, NULL),
-(77, 5, 1636, 'Geographic depiction', NULL, 22, '[\"valuesuggest:geonames:geonames\"]', 0, 0, NULL),
-(78, 5, 1273, 'Genre', NULL, 23, '[\"valuesuggest:lc:genreForms\"]', 0, 0, NULL),
-(79, 5, 1132, 'Link to', 'Links to WorldCat, WikiData or WikiCommons go here.\r\nURL of a reference Web page that unambiguously indicates the item\'s identity. E.g. the URL of the item\'s Wikipedia page, Wikidata entry, or official website.', 24, '[\"uri\"]', 0, 0, NULL),
-(80, 5, 800, 'Collection', NULL, 25, '[\"literal\"]', 0, 0, NULL),
-(81, 5, 1522, 'Related Item', NULL, 26, '[\"literal\",\"uri\"]', 0, 0, NULL),
-(82, 5, 1574, 'License', NULL, 27, '[\"literal\",\"customvocab:2\"]', 0, 0, NULL),
-(83, 5, 1441, 'Access condition', NULL, 28, '[\"literal\",\"numeric:timestamp\"]', 0, 0, NULL),
-(84, 5, 1512, 'Copyright', NULL, 29, '[\"literal\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
-(85, 5, 1499, 'Provider', NULL, 30, '[\"literal\",\"valuesuggest:geonames:geonames\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
 (86, 6, 1451, 'Title', NULL, 1, '[\"literal\"]', 1, 0, NULL),
 (87, 6, 738, 'Description', NULL, 2, NULL, 1, 0, NULL),
 (88, 6, 556, 'Date', NULL, 3, '[\"literal\"]', 0, 0, NULL),
@@ -4412,7 +4382,39 @@ INSERT INTO `resource_template_property` (`id`, `resource_template_id`, `propert
 (228, 17, 400, NULL, 'A contact point for the organization.', 5, '[\"resource:item\"]', 0, 0, NULL),
 (229, 18, 1451, NULL, 'The name of the person.', 1, NULL, 1, 0, NULL),
 (230, 18, 1001, NULL, 'Email address of the person.', 2, NULL, 0, 0, NULL),
-(231, 18, 712, NULL, 'The telephone number.', 3, NULL, 0, 0, NULL);
+(231, 18, 712, NULL, 'The telephone number.', 3, NULL, 0, 0, NULL),
+(232, 19, 1451, 'Book title', NULL, 1, '[\"literal\"]', 1, 0, NULL),
+(233, 19, 903, 'Author', NULL, 2, '[\"literal\",\"uri\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, 'en'),
+(234, 19, 1396, 'Translator', NULL, 3, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, 'en'),
+(235, 19, 1430, 'Editor', NULL, 4, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(236, 19, 1408, 'Illustrator', NULL, 5, '[\"literal\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(237, 19, 562, 'Contributor', NULL, 6, '[\"literal\",\"uri\",\"valuesuggest:ndeterms:wikipers\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(238, 19, 738, 'Description', NULL, 7, '[\"literal\"]', 0, 0, 'en'),
+(239, 19, 1216, 'Place of publication', NULL, 8, '[\"literal\",\"valuesuggest:geonames:geonames\"]', 0, 0, 'en'),
+(240, 19, 1527, 'Publisher', NULL, 9, '[\"literal\",\"uri\",\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(241, 19, 556, 'Year of publication', NULL, 10, '[\"literal\",\"numeric:timestamp\",\"numeric:interval\"]', 0, 0, NULL),
+(242, 19, 519, 'Copyright year', NULL, 11, '[\"literal\",\"numeric:timestamp\"]', 0, 0, NULL),
+(243, 19, 791, 'Manufacturer', NULL, 12, '[\"literal\",\"valuesuggest:ndeterms:stcn\",\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(244, 19, 116, 'Physical Description', NULL, 13, '[\"literal\",\"uri\",\"valuesuggest:ndeterms:wikiall\"]', 0, 0, 'en'),
+(245, 19, 106, 'Number of pages', NULL, 14, '[\"literal\"]', 0, 0, 'en'),
+(246, 19, 1067, 'Size', NULL, 15, '[\"literal\"]', 0, 0, 'en'),
+(247, 19, 767, 'Language', NULL, 16, '[\"literal\",\"valuesuggest:lc:iso6391\"]', 0, 0, 'en'),
+(248, 19, 934, 'Edition', NULL, 17, '[\"literal\"]', 0, 0, 'en'),
+(249, 19, 858, 'Serial Title', NULL, 18, '[\"literal\"]', 0, 0, NULL),
+(250, 19, 358, 'Volume', NULL, 19, '[\"literal\"]', 0, 0, NULL),
+(251, 19, 277, 'Callnumber', NULL, 20, '[\"literal\"]', 0, 0, 'en'),
+(252, 19, 1394, 'Item location', 'Geonames van ICL ', 21, '[\"literal\",\"valuesuggest:geonames:geonames\"]', 0, 0, 'en'),
+(253, 19, 574, 'Abstract', NULL, 22, '[\"literal\"]', 0, 0, 'en'),
+(254, 19, 772, 'Keywords', NULL, 23, '[\"literal\",\"valuesuggest:ndeterms:wikiall\"]', 0, 1, 'en'),
+(255, 19, 1636, 'Geographic depiction', NULL, 24, '[\"valuesuggest:geonames:geonames\"]', 0, 0, 'en'),
+(256, 19, 1273, 'Genre', NULL, 25, '[\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:lc:genreForms\"]', 0, 0, 'en'),
+(257, 19, 1132, 'Link to', 'Links to WorldCat, WikiData or WikiCommons go here.\r\nURL of a reference Web page that unambiguously indicates the item\'s identity. E.g. the URL of the item\'s Wikipedia page, Wikidata entry, or official website.', 26, '[\"uri\"]', 0, 0, NULL),
+(258, 19, 800, 'Collection', NULL, 27, '[\"literal\"]', 0, 0, NULL),
+(259, 19, 1522, 'Related Item', NULL, 28, '[\"literal\",\"uri\"]', 0, 0, NULL),
+(260, 19, 1574, 'License', NULL, 29, '[\"literal\",\"uri\",\"valuesuggest:ndeterms:wikiall\"]', 0, 0, NULL),
+(261, 19, 1441, 'Access condition', NULL, 30, '[\"literal\",\"numeric:timestamp\"]', 0, 0, NULL),
+(262, 19, 1512, 'Copyright', NULL, 31, '[\"literal\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL),
+(263, 19, 1499, 'Provider', NULL, 32, '[\"literal\",\"valuesuggest:ndeterms:wikiall\",\"valuesuggest:oclc:viaf\"]', 0, 0, NULL);
 
 -- --------------------------------------------------------
 
@@ -5847,13 +5849,13 @@ ALTER TABLE `resource_meta_resource_template_meta_names`
 -- AUTO_INCREMENT for table `resource_template`
 --
 ALTER TABLE `resource_template`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=20;
 
 --
 -- AUTO_INCREMENT for table `resource_template_property`
 --
 ALTER TABLE `resource_template_property`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=232;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=264;
 
 --
 -- AUTO_INCREMENT for table `search_config`
